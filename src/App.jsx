@@ -42,10 +42,7 @@ export default function App() {
     <div className="app">
       <header className="app-header">
         <div>
-          <h1>Biblioteca CRUD</h1>
-          <p className="lead">
-            Gestión de libros: alta, listado, edición y baja. Los datos se guardan en el navegador (LocalStorage).
-          </p>
+          <h1>Biblioteca</h1>
         </div>
       </header>
 
@@ -68,10 +65,6 @@ export default function App() {
           />
         </section>
       </main>
-
-      <footer className="app-footer">
-        <p>Proyecto académico — React + Vite + LocalStorage</p>
-      </footer>
     </div>
   )
 }
